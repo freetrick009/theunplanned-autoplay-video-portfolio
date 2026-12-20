@@ -1304,134 +1304,51 @@ h1,h2,h3,.logo,.nav-cta,.btn,.section-label,.eyebrow,.service small,.step b {
     transform: translateY(-5px);
 }
 
-/* THE UNPLANNED HERO LOGO VIDEO */
 
 
-
-.hero-video {
-    position: absolute;
-    top: 50%;
-    right: -2%;
-    left: auto;
-    width: 52%;
-    height: 105%;
-    object-fit: contain;
-    object-position: right center;
-    transform: translateY(-50%);
-    z-index: 1;
-    pointer-events: none;
-    background: #000000;
-    mix-blend-mode: screen;
-    filter: brightness(1.08) contrast(1.12);
-}
-
-
-
-
-
-
-/* THEUNPLANNED — PROFESSIONAL HERO BACKGROUND */
-
-.hero {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-    background:
-        radial-gradient(
-            circle at 80% 20%,
-            rgba(153, 177, 108, 0.22),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 10% 85%,
-            rgba(145, 170, 132, 0.18),
-            transparent 40%
-        ),
-        linear-gradient(
-            135deg,
-            #f8f9f5,
-            #edf1e9,
-            #f8f9f5
-        ) !important;
-    color: #20291f !important;
-}
-
-.hero h1 {
-    color: #20291f !important;
-}
-
-.hero h1 span {
-    color: #718746 !important;
-}
-
-.hero .eyebrow {
-    color: #43513f !important;
-}
-
-.hero .hero-description {
-    color: #485547 !important;
-}
-
-.hero .scroll-text {
-    color: #4f5c4c !important;
-}
-
-.hero-video {
-    display: none !important;
-}
-
-
-/* MOBILE HERO */
-
-@media (max-width: 700px) {
-
-    .hero {
-        background: #000000 !important;
-        min-height: 680px;
-        height: auto;
-    }
-
-    .hero-video {
-        display: block !important;
-        position: absolute;
-        top: 50%;
-        right: -5%;
-        left: auto;
-        width: 100%;
-        height: 75%;
-        object-fit: contain;
-        object-position: center;
-        transform: translateY(-50%);
-        z-index: 1;
-    }
 
     .hero-content {
         position: relative;
         z-index: 2;
     }
 }
-/* THEUNPLANNED — ANIMATED LOGO ON ALL DEVICES */
+
+    /* THEUNPLANNED BLACK HERO */
 
 .hero {
     position: relative;
     overflow: hidden;
     isolation: isolate;
+    background: #000000 !important;
+    color: #ffffff !important;
 }
 
-.hero-video {
-    display: block !important;
+.hero h1 {
+    color: #ffffff !important;
+}
+
+.hero h1 span {
+    color: #d7ff45 !important;
+}
+
+.hero .eyebrow,
+.hero .hero-description,
+.hero .scroll-text {
+    color: #ffffff !important;
+}
+
+/* LOGO */
+
+.hero-logo {
     position: absolute;
     top: 50%;
-    right: 0;
-    width: 48%;
-    height: 100%;
+    right: -2%;
+    width: 52%;
+    height: auto;
+    max-height: 90%;
     object-fit: contain;
-    object-position: center;
     transform: translateY(-50%);
     z-index: 1;
-    pointer-events: none;
-    background: transparent;
-    mix-blend-mode: screen;
 }
 
 .hero-content {
@@ -1439,30 +1356,18 @@ h1,h2,h3,.logo,.nav-cta,.btn,.section-label,.eyebrow,.service small,.step b {
     z-index: 2;
 }
 
-/* MOBILE */
-
 @media (max-width: 700px) {
-
     .hero {
         min-height: 680px;
         height: auto;
     }
 
-    .hero-video {
-        display: block !important;
-        width: 100%;
-        height: 65%;
-        right: 0;
-        top: 50%;
-        object-fit: contain;
-        object-position: center;
-        transform: translateY(-50%);
-        z-index: 1;
+    .hero-logo {
+        width: 85%;
+        right: -3%;
+        max-height: 70%;
     }
-
-    .hero-content {
-        z-index: 2;
-    }
+}
 }
 </style>
 </head>
@@ -1501,9 +1406,11 @@ h1,h2,h3,.logo,.nav-cta,.btn,.section-label,.eyebrow,.service small,.step b {
 
 <header class="hero">
 
-  <video class="hero-video" autoplay muted loop playsinline>
-    <source src="The-Unplanned animated-logo.mp4" type="video/mp4">
-  </video>
+  <img
+    src="theunplanned-logo.png"
+    alt="THEUNPLANNED Logo"
+    class="hero-logo"
+>
 
   <div class="hero-glow"></div>
   <div class="hero-glow-two"></div>
